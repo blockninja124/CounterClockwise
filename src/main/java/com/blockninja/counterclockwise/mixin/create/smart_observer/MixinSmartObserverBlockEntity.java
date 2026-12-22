@@ -19,9 +19,7 @@ import java.util.concurrent.atomic.AtomicReference;
 public class MixinSmartObserverBlockEntity {
     @WrapOperation(
             method = "tick",
-            at = @At(value = "INVOKE", target = "Lnet/minecraft/world/level/Level;getBlockState(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/level/block/state/BlockState;", remap = true),
-            remap = false
-    )
+            at = @At(value = "INVOKE", target = "Lnet/minecraft/world/level/Level;getBlockState(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/level/block/state/BlockState;", remap = true))
     private static BlockState wrapRelative(Level instance, BlockPos pPos, Operation<BlockState> original, @Local(name = "targetPos") BlockPos targetPos) {
         // We use atomics to get the lambda to be happy but its technically all run in sequence so it's fine
         AtomicReference<BlockState> ogState = new AtomicReference<>(original.call(instance, pPos));

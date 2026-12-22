@@ -191,6 +191,9 @@ dependencies {
     compileOnly(fg.deobf("dev.engine-room.flywheel:flywheel-forge-api-${minecraft_version}:${flywheel_version}"))
     runtimeOnly(fg.deobf("dev.engine-room.flywheel:flywheel-forge-${minecraft_version}:${flywheel_version}"))
     implementation(fg.deobf("com.tterrag.registrate:Registrate:${registrate_version}"))
+
+    // Mod doesn't work in dev runtime
+    compileOnly fg.deobf("curse.maven:lever-drugster-1530992:8320015")
 }
 
 configurations {

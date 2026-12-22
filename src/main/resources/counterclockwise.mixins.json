@@ -24,7 +24,8 @@
     "create.psi.MixinPortableStorageInterfaceMovement",
     "create.smart_observer.MixinSmartObserverBlockEntity",
     "create.sticker.MixinStickerBlockEntity",
-    "create.turntable.MixinKineticBlockEntity"
+    "create.turntable.MixinKineticBlockEntity",
+    "lever_drugs.MixinReachUtil"
   ],
   "client": [
     "create.mechanical_arm.client.MixinArmInteractionPoint",
