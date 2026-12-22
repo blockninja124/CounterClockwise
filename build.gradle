@@ -131,7 +131,6 @@ repositories {
     maven { url 'https://modmaven.dev/' }
 
     maven { url = "https://maven.createmod.net" } // Create, Ponder, Flywheel
-    maven { url = "https://maven.ithundxr.dev/mirror" } // Registrate
     maven { url = "https://raw.githubusercontent.com/Fuzss/modresources/main/maven/" } // ForgeConfigAPIPort
     maven { url = 'https://repo.spongepowered.org/repository/maven-public/' }
 
@@ -158,6 +157,12 @@ repositories {
         url = 'https://maven.valkyrienskies.org'
     }
 
+    maven {
+        url = "https://maven.ithundxr.dev/mirror"
+        content {
+            includeGroupAndSubgroups("com.tterrag")
+        }
+    } // Registrate
 }
 
 dependencies {
