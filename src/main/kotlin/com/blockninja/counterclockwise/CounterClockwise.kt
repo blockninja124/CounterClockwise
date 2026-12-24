@@ -4,6 +4,7 @@ import com.blockninja.counterclockwise.entity.CounterClockwiseEntityTypes
 import com.blockninja.counterclockwise.ships.BeltStorageForceInducer
 import com.blockninja.counterclockwise.ships.EjectorForceInducer
 import com.blockninja.counterclockwise.ships.FanForceInducer
+import com.blockninja.counterclockwise.ships.TurntableUtil
 import com.simibubi.create.AllBlocks
 import net.minecraft.core.BlockPos
 import net.minecraft.world.level.Level
@@ -101,7 +102,7 @@ class CounterClockwise {
         })
 
         vsApi.physTickEvent.on { event ->
-            TempUtil.onPhysTick(event.world)
+            TurntableUtil.onPhysTick(event.world)
         }
 
         CounterClockwiseEntityTypes.register(MOD_BUS)
